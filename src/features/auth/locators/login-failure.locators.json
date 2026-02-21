@@ -1,0 +1,42 @@
+{
+  "usernameInput": {
+    "web": {
+      "desktop": "[data-test='username']",
+      "responsive": "[data-test='username']"
+    },
+    "mobile": {
+      "android": "TODO_ANDROID_SELECTOR",
+      "ios": "TODO_IOS_SELECTOR"
+    }
+  },
+  "passwordInput": {
+    "web": {
+      "desktop": "[data-test='password']",
+      "responsive": "[data-test='password']"
+    },
+    "mobile": {
+      "android": "TODO_ANDROID_SELECTOR",
+      "ios": "TODO_IOS_SELECTOR"
+    }
+  },
+  "loginButton": {
+    "web": {
+      "desktop": "[data-test='login-button']",
+      "responsive": "[data-test='login-button']"
+    },
+    "mobile": {
+      "android": "TODO_ANDROID_SELECTOR",
+      "ios": "TODO_IOS_SELECTOR"
+    }
+  },
+  "loginErrorMessage": {
+    "web": {
+      "desktop": "[data-test='login-error']",
+      "responsive": "[data-test='login-error']"
+    },
+    "mobile": {
+      "android": "TODO_ANDROID_SELECTOR",
+      "ios": "TODO_IOS_SELECTOR"
+    }
+  }
+}

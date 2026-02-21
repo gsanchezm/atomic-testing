@@ -1,0 +1,79 @@
+{
+  "usernameInput": {
+    "web": {
+      "desktop": "[data-test='username']",
+      "responsive": "[data-test='username']"
+    },
+    "mobile": {
+      "android": "TODO_ANDROID_SELECTOR",
+      "ios": "TODO_IOS_SELECTOR"
+    }
+  },
+  "passwordInput": {
+    "web": {
+      "desktop": "[data-test='password']",
+      "responsive": "[data-test='password']"
+    },
+    "mobile": {
+      "android": "TODO_ANDROID_SELECTOR",
+      "ios": "TODO_IOS_SELECTOR"
+    }
+  },
+  "loginButton": {
+    "web": {
+      "desktop": "[data-test='login-button']",
+      "responsive": "[data-test='login-button']"
+    },
+    "mobile": {
+      "android": "TODO_ANDROID_SELECTOR",
+      "ios": "TODO_IOS_SELECTOR"
+    }
+  },
+  "countrySelector": {
+    "web": {
+      "desktop": "[data-test='country-selector']",
+      "responsive": "[data-test='country-selector']"
+    },
+    "mobile": {
+      "android": "TODO_ANDROID_SELECTOR",
+      "ios": "TODO_IOS_SELECTOR"
+    }
+  },
+  "__visual__": {
+    "loginScreen": {
+      "baselineKey": "auth-login-screen",
+      "capture": {
+        "web": { "mode": "fullPage" },
+        "mobile": { "mode": "viewport" }
+      },
+      "settle": {
+        "web": { "strategy": "networkidle+fonts+animations", "timeoutMs": 8000 },
+        "mobile": { "strategy": "idle+no-animations", "timeoutMs": 8000 }
+      },
+      "diff": {
+        "threshold": 0.08,
+        "maxDiffPixelRatio": 0.004
+      },
+      "mask": {
+        "web": {
+          "desktop": ["TODO_TIMESTAMP"],
+          "responsive": ["TODO_TIMESTAMP"]
+        },
+        "mobile": {
+          "android": ["TODO_TIMESTAMP"],
+          "ios": ["TODO_TIMESTAMP"]
+        }
+      },
+      "region": {
+        "web": {
+          "desktop": "TODO_LOGIN_CONTAINER",
+          "responsive": "TODO_LOGIN_CONTAINER"
+        },
+        "mobile": {
+          "android": "TODO_LOGIN_CONTAINER",
+          "ios": "TODO_LOGIN_CONTAINER"
+        }
+      }
+    }
+  }
+}

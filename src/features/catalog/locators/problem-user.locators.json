@@ -1,0 +1,17 @@
+{
+  "pizzaCard": {
+    "web": "[data-testid=\"pizza-card\"]",
+    "android": "TODO_ANDROID_PIZZA_CARD",
+    "ios": "TODO_IOS_PIZZA_CARD"
+  },
+  "pizzaPrice": {
+    "web": "[data-testid=\"pizza-price\"]",
+    "android": "TODO_ANDROID_PIZZA_PRICE",
+    "ios": "TODO_IOS_PIZZA_PRICE"
+  },
+  "pizzaImage": {
+    "web": "[data-testid=\"pizza-image\"]",
+    "android": "TODO_ANDROID_PIZZA_IMAGE",
+    "ios": "TODO_IOS_PIZZA_IMAGE"
+  }
+}

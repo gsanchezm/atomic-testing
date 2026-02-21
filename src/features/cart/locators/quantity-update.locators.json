@@ -1,0 +1,42 @@
+{
+  "cartItemQuantity": {
+    "web": {
+      "desktop": "TODO_DESKTOP_SELECTOR",
+      "responsive": "TODO_RESPONSIVE_SELECTOR"
+    },
+    "mobile": {
+      "android": "TODO_ANDROID_SELECTOR",
+      "ios": "TODO_IOS_SELECTOR"
+    }
+  },
+  "increaseQuantityButton": {
+    "web": {
+      "desktop": "TODO_DESKTOP_SELECTOR",
+      "responsive": "TODO_RESPONSIVE_SELECTOR"
+    },
+    "mobile": {
+      "android": "TODO_ANDROID_SELECTOR",
+      "ios": "TODO_IOS_SELECTOR"
+    }
+  },
+  "decreaseQuantityButton": {
+    "web": {
+      "desktop": "TODO_DESKTOP_SELECTOR",
+      "responsive": "TODO_RESPONSIVE_SELECTOR"
+    },
+    "mobile": {
+      "android": "TODO_ANDROID_SELECTOR",
+      "ios": "TODO_IOS_SELECTOR"
+    }
+  },
+  "cartItemPrice": {
+    "web": {
+      "desktop": "TODO_DESKTOP_SELECTOR",
+      "responsive": "TODO_RESPONSIVE_SELECTOR"
+    },
+    "mobile": {
+      "android": "TODO_ANDROID_SELECTOR",
+      "ios": "TODO_IOS_SELECTOR"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "toppingsSelector": {
+    "desktop": "[data-testid='toppings-selector']",
+    "responsive": "[data-testid='toppings-selector']"
+  },
+  "toppingLimitMessage": {
+    "desktop": "[data-testid='topping-limit-message']",
+    "responsive": "[data-testid='topping-limit-message']"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "sizeSelector": {
+    "desktop": "[data-testid='size-selector']",
+    "responsive": "[data-testid='size-selector']"
+  },
+  "toppingsSelector": {
+    "desktop": "[data-testid='toppings-selector']",
+    "responsive": "[data-testid='toppings-selector']"
+  },
+  "unitPriceDisplay": {
+    "desktop": "[data-testid='unit-price']",
+    "responsive": "[data-testid='unit-price']"
+  },
+  "addToCartButton": {
+    "desktop": "[data-testid='add-to-cart-btn']",
+    "responsive": "[data-testid='add-to-cart-btn']"
+  },
+  "__visual__": {
+    "baselineKey": "pizza-builder"
+  }
+}

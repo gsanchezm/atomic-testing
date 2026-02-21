@@ -1,0 +1,22 @@
+{
+  "cartBadge": {
+    "web": {
+      "desktop": "TODO_DESKTOP_SELECTOR",
+      "responsive": "TODO_RESPONSIVE_SELECTOR"
+    },
+    "mobile": {
+      "android": "TODO_ANDROID_SELECTOR",
+      "ios": "TODO_IOS_SELECTOR"
+    }
+  },
+  "countrySelector": {
+    "web": {
+      "desktop": "TODO_DESKTOP_SELECTOR",
+      "responsive": "TODO_RESPONSIVE_SELECTOR"
+    },
+    "mobile": {
+      "android": "TODO_ANDROID_SELECTOR",
+      "ios": "TODO_IOS_SELECTOR"
+    }
+  }
+}

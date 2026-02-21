@@ -1,0 +1,14 @@
+{
+  "checkoutErrorMessage": {
+    "web": {
+      "desktop": "TODO_DESKTOP_CHECKOUT_ERROR_MESSAGE",
+      "responsive": "TODO_RESPONSIVE_CHECKOUT_ERROR_MESSAGE"
+    }
+  },
+  "fieldErrorMessage": {
+    "web": {
+      "desktop": "TODO_DESKTOP_FIELD_ERROR_MESSAGE",
+      "responsive": "TODO_RESPONSIVE_FIELD_ERROR_MESSAGE"
+    }
+  }
+}

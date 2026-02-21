@@ -1,0 +1,20 @@
+{
+  "catalogContainer": {
+    "desktop": "TODO_CATALOG_CONTAINER_DESKTOP",
+    "responsive": "TODO_CATALOG_CONTAINER_RESPONSIVE"
+  },
+  "pizzaCard": {
+    "desktop": "TODO_PIZZA_CARD_DESKTOP",
+    "responsive": "TODO_PIZZA_CARD_RESPONSIVE"
+  },
+  "priceLabel": {
+    "desktop": "TODO_PRICE_LABEL_DESKTOP",
+    "responsive": "TODO_PRICE_LABEL_RESPONSIVE"
+  },
+  "__visual__": {
+    "catalog-market-pricing": {
+      "element": "catalogContainer",
+      "threshold": 0.02
+    }
+  }
+}

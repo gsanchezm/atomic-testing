@@ -1,0 +1,139 @@
+{
+  "nameInput": {
+    "web": {
+      "desktop": "TODO_DESKTOP_SELECTOR",
+      "responsive": "TODO_RESPONSIVE_SELECTOR"
+    },
+    "mobile": {
+      "android": "TODO_ANDROID_SELECTOR",
+      "ios": "TODO_IOS_SELECTOR"
+    }
+  },
+  "addressInput": {
+    "web": {
+      "desktop": "TODO_DESKTOP_SELECTOR",
+      "responsive": "TODO_RESPONSIVE_SELECTOR"
+    },
+    "mobile": {
+      "android": "TODO_ANDROID_SELECTOR",
+      "ios": "TODO_IOS_SELECTOR"
+    }
+  },
+  "phoneInput": {
+    "web": {
+      "desktop": "TODO_DESKTOP_SELECTOR",
+      "responsive": "TODO_RESPONSIVE_SELECTOR"
+    },
+    "mobile": {
+      "android": "TODO_ANDROID_SELECTOR",
+      "ios": "TODO_IOS_SELECTOR"
+    }
+  },
+  "coloniaInput": {
+    "web": {
+      "desktop": "TODO_DESKTOP_SELECTOR",
+      "responsive": "TODO_RESPONSIVE_SELECTOR"
+    },
+    "mobile": {
+      "android": "TODO_ANDROID_SELECTOR",
+      "ios": "TODO_IOS_SELECTOR"
+    }
+  },
+  "propinaInput": {
+    "web": {
+      "desktop": "TODO_DESKTOP_SELECTOR",
+      "responsive": "TODO_RESPONSIVE_SELECTOR"
+    },
+    "mobile": {
+      "android": "TODO_ANDROID_SELECTOR",
+      "ios": "TODO_IOS_SELECTOR"
+    }
+  },
+  "zipCodeInput": {
+    "web": {
+      "desktop": "TODO_DESKTOP_SELECTOR",
+      "responsive": "TODO_RESPONSIVE_SELECTOR"
+    },
+    "mobile": {
+      "android": "TODO_ANDROID_SELECTOR",
+      "ios": "TODO_IOS_SELECTOR"
+    }
+  },
+  "plzInput": {
+    "web": {
+      "desktop": "TODO_DESKTOP_SELECTOR",
+      "responsive": "TODO_RESPONSIVE_SELECTOR"
+    },
+    "mobile": {
+      "android": "TODO_ANDROID_SELECTOR",
+      "ios": "TODO_IOS_SELECTOR"
+    }
+  },
+  "prefecturaInput": {
+    "web": {
+      "desktop": "TODO_DESKTOP_SELECTOR",
+      "responsive": "TODO_RESPONSIVE_SELECTOR"
+    },
+    "mobile": {
+      "android": "TODO_ANDROID_SELECTOR",
+      "ios": "TODO_IOS_SELECTOR"
+    }
+  },
+  "submitOrderButton": {
+    "web": {
+      "desktop": "TODO_DESKTOP_SELECTOR",
+      "responsive": "TODO_RESPONSIVE_SELECTOR"
+    },
+    "mobile": {
+      "android": "TODO_ANDROID_SELECTOR",
+      "ios": "TODO_IOS_SELECTOR"
+    }
+  },
+  "orderSuccessContainer": {
+    "web": {
+      "desktop": "TODO_DESKTOP_SELECTOR",
+      "responsive": "TODO_RESPONSIVE_SELECTOR"
+    },
+    "mobile": {
+      "android": "TODO_ANDROID_SELECTOR",
+      "ios": "TODO_IOS_SELECTOR"
+    }
+  },
+  "__visual__": {
+    "orderSuccessScreen": {
+      "baselineKey": "checkout-success-order-confirmation",
+      "capture": {
+        "web": { "mode": "viewport" },
+        "mobile": { "mode": "viewport" }
+      },
+      "settle": {
+        "web": { "strategy": "networkidle+fonts+animations", "timeoutMs": 8000 },
+        "mobile": { "strategy": "idle+no-animations", "timeoutMs": 8000 }
+      },
+      "diff": {
+        "threshold": 0.08,
+        "maxDiffPixelRatio": 0.004
+      },
+      "mask": {
+        "web": {
+          "desktop": ["TODO_DESKTOP_TIMESTAMP_SELECTOR", "TODO_DESKTOP_ORDER_ID_SELECTOR"],
+          "responsive": ["TODO_RESPONSIVE_TIMESTAMP_SELECTOR", "TODO_RESPONSIVE_ORDER_ID_SELECTOR"]
+        },
+        "mobile": {
+          "android": ["TODO_ANDROID_TIMESTAMP_SELECTOR", "TODO_ANDROID_ORDER_ID_SELECTOR"],
+          "ios": ["TODO_IOS_TIMESTAMP_SELECTOR", "TODO_IOS_ORDER_ID_SELECTOR"]
+        }
+      },
+      "region": {
+        "web": {
+          "desktop": "TODO_DESKTOP_ORDER_SUCCESS_REGION",
+          "responsive": "TODO_RESPONSIVE_ORDER_SUCCESS_REGION"
+        },
+        "mobile": {
+          "android": "TODO_ANDROID_ORDER_SUCCESS_REGION",
+          "ios": "TODO_IOS_ORDER_SUCCESS_REGION"
+        }
+      }
+    }
+  }
+}

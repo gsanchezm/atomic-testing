@@ -1,0 +1,22 @@
+{
+  "cartItemRow": {
+    "desktop": "[data-testid='cart-item-row']",
+    "responsive": "[data-testid='cart-item-row']"
+  },
+  "cartItemQuantity": {
+    "desktop": "[data-testid='cart-item-quantity']",
+    "responsive": "[data-testid='cart-item-quantity']"
+  },
+  "cartItemPrice": {
+    "desktop": "[data-testid='cart-item-price']",
+    "responsive": "[data-testid='cart-item-price']"
+  },
+  "removeItemButton": {
+    "desktop": "[data-testid='remove-item-btn']",
+    "responsive": "[data-testid='remove-item-btn']"
+  },
+  "cartTotal": {
+    "desktop": "[data-testid='cart-total']",
+    "responsive": "[data-testid='cart-total']"
+  }
+}

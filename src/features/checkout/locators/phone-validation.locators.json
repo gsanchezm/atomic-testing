@@ -1,0 +1,14 @@
+{
+  "phoneInput": {
+    "web": {
+      "desktop": "TODO_DESKTOP_PHONE_INPUT",
+      "responsive": "TODO_RESPONSIVE_PHONE_INPUT"
+    }
+  },
+  "phoneErrorMessage": {
+    "web": {
+      "desktop": "TODO_DESKTOP_PHONE_ERROR_MESSAGE",
+      "responsive": "TODO_RESPONSIVE_PHONE_ERROR_MESSAGE"
+    }
+  }
+}

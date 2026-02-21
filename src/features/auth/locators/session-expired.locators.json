@@ -1,0 +1,12 @@
+{
+  "loginScreen": {
+    "web": {
+      "desktop": "[data-test='login-container']",
+      "responsive": "[data-test='login-container']"
+    },
+    "mobile": {
+      "android": "TODO_ANDROID_SELECTOR",
+      "ios": "TODO_IOS_SELECTOR"
+    }
+  }
+}
